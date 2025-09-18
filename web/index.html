@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="tr">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>AHL Pay</title>
+        <meta name="robots" content="noindex, nofollow" />
+        <link rel="stylesheet" href="../styles/tw.css" />
+    </head>
+    <body class="dark flex items-center justify-center h-screen p-5">
+        <div style="opacity: 0" class="darkCircle grow"></div>
+        <div class="lightCircle"></div>
+        <img class="class h-8 w-40 fixed top-5 left-5" src="https://www.ahlpay.com.tr/assets/img/ahl/logo.svg" />
+        <div class="w-full max-w-lg space-y-10">
+            <div class="flex items-center space-x-5 justify-center">
+                <img class="h-16 invert ts-all dark:invert-0" src="https://cdn.turkishpro.gg/assets/logos/white.png" alt="TurkishPro" />
+
+                <svg class="w-12 h-12" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M18 6L12 12M12 12L6 18M12 12L18 18M12 12L6 6"
+                        stroke="var(--gray-100)"
+                        stroke-width="1.5"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                    />
+                </svg>
+
+                <img
+                    class="h-16 grayscale ts-all brightness-200 invert dark:invert-0"
+                    src="https://www.ahlpay.com.tr/assets/img/ahl/logo.svg#svgView(viewBox(0, 0, 280, 256))"
+                    alt="AHL Pay"
+                />
+            </div>
+            <div id="main-container" class="w-full bg-secondary relative overflow-hidden ts-all p-10 rounded-4xl border shadow-lg/5 dark:shadow-lg">
+                <div id="login-page" class="w-full">
+                    <h1 class="text-2xl font-semibold text-foreground">Hesabını Bağla</h1>
+                    <p class="text-muted">Turnuva heyecanına katılmak için hesabını bağla.</p>
+
+                    <form id="login-form">
+                        <div class="w-full space-y-5 pt-10">
+                            <div class="w-full min-w-[200px]">
+                                <div class="relative">
+                                    <input
+                                        id="phone-input"
+                                        name="phone"
+                                        type="text"
+                                        class="peer ts-all placeholder:text-muted text-foreground text-sm border rounded-2xl bg-input px-5 py-4 w-full transition duration-300 ease focus:outline-none focus:border-gray-100 hover:border-gray-100"
+                                    />
+                                    <label
+                                        class="absolute ts-all pointer-events-none cursor-text bg-secondary px-1 left-2.5 -translate-y-1/2 text-muted text-sm transition-all transform origin-left -top-0 peer-focus:text-muted/75"
+                                    >
+                                        Telefon Numarası
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="w-full min-w-[200px]">
+                                <div class="relative">
+                                    <input
+                                        id="password-input"
+                                        type="password"
+                                        name="password"
+                                        class="peer ts-all placeholder:text-muted text-foreground text-sm border rounded-2xl bg-input px-5 py-4 w-full transition duration-300 ease focus:outline-none focus:border-gray-100 hover:border-gray-100"
+                                    />
+                                    <label
+                                        class="absolute ts-all pointer-events-none cursor-text bg-secondary px-1 left-2.5 -translate-y-1/2 text-muted text-sm transition-all transform origin-left -top-0 peer-focus:text-muted/75"
+                                    >
+                                        Şifre
+                                    </label>
+                                </div>
+                            </div>
+
+                            <button
+                                type="submit"
+                                class="w-full bg-primary ts-all hover:opacity-90 hover:scale-95 active:scale-100 cursor-pointer select-none text-primary-foreground text-center flex items-center h-12 rounded-2xl justify-center font-semibold text-lg border-b border-primary-foreground/40"
+                            >
+                                Hesabımı Bağla
+                            </button>
+                        </div>
+                    </form>
+                </div>
+                <div id="otp-page" class="w-full absolute top-0 left-full opacity-0 p-10 flex flex-col">
+                    <h1 class="text-2xl font-semibold text-foreground">Doğrulama Kodu</h1>
+                    <p class="text-muted">Kimliğini doğrulamak için doğrulama kodunu gir.</p>
+
+                    <form id="otp-form">
+                        <div class="w-full space-y-5 pt-10 flex-1 h-full justify-between">
+                            <div class="w-full min-w-[200px]">
+                                <div class="relative">
+                                    <input
+                                        id="otp-input"
+                                        type="text"
+                                        name="otp"
+                                        class="peer ts-all placeholder:text-muted text-foreground text-sm border rounded-2xl bg-input px-5 py-4 w-full transition duration-300 ease focus:outline-none focus:border-gray-100 hover:border-gray-100"
+                                    />
+                                    <label
+                                        class="absolute ts-all pointer-events-none cursor-text bg-secondary px-1 left-2.5 -translate-y-1/2 text-muted text-sm transition-all transform origin-left -top-0 peer-focus:text-muted/75"
+                                    >
+                                        OTP
+                                    </label>
+                                </div>
+                            </div>
+
+                            <button
+                                type="submit"
+                                class="w-full bg-primary ts-all hover:opacity-90 hover:scale-95 active:scale-100 cursor-pointer select-none text-primary-foreground text-center flex items-center h-12 rounded-2xl justify-center font-semibold text-lg border-b border-primary-foreground/40"
+                            >
+                                Doğrula
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <div class="flex items-center space-x-3 justify-center">
+                <img class="w-12 h-12 rounded-full" src="https://cdn.turkishpro.gg/avatars/1.png" />
+                <div class="space-y-1">
+                    <h1 class="text-lg font-medium leading-none">Username</h1>
+                    <p class="text-muted leading-none">olarak giriş yapıyorsunuz</p>
+                </div>
+            </div>
+        </div>
+        <label class="fixed top-5 ts-all right-5 w-12 h-12 bg-secondary border rounded-full flex items-center justify-center">
+            <input type="checkbox" class="opacity-0 fixed top-5 right-5 w-12 h-12 z-10" />
+            <span class="slider round"></span>
+
+            <svg class="hidden dark:block" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M10.5163 2.04296C10.6958 2.27649 10.722 2.59345 10.5832 2.85326C9.99927 3.9469 9.66792 5.19607 9.66792 6.52485C9.66792 10.8367 13.1633 14.3321 17.4751 14.3321C18.8039 14.3321 20.0531 14.0007 21.1467 13.4168C21.4065 13.278 21.7235 13.3042 21.957 13.4837C22.1906 13.6632 22.2974 13.9627 22.2302 14.2495C21.1556 18.8349 17.0409 22.25 12.1269 22.25C6.39589 22.25 1.75 17.6041 1.75 11.8731C1.75 6.95906 5.16505 2.84445 9.7505 1.76979C10.0373 1.70258 10.3368 1.80944 10.5163 2.04296Z"
+                    fill="var(--foreground)"
+                />
+            </svg>
+
+            <svg class="dark:hidden" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M6.25 12C6.25 8.82436 8.82436 6.25 12 6.25C15.1756 6.25 17.75 8.82436 17.75 12C17.75 15.1756 15.1756 17.75 12 17.75C8.82436 17.75 6.25 15.1756 6.25 12Z"
+                    fill="var(--foreground)"
+                />
+                <path
+                    fill-rule="evenodd"
+                    clip-rule="evenodd"
+                    d="M10.9955 3C10.9955 2.44772 11.4432 2 11.9955 2H12.0045C12.5568 2 13.0045 2.44772 13.0045 3C13.0045 3.55228 12.5568 4 12.0045 4H11.9955C11.4432 4 10.9955 3.55228 10.9955 3ZM17.3588 5.63599C17.3588 5.0837 17.8065 4.63599 18.3588 4.63599H18.3678C18.9201 4.63599 19.3678 5.0837 19.3678 5.63599C19.3678 6.18827 18.9201 6.63599 18.3678 6.63599H18.3588C17.8065 6.63599 17.3588 6.18827 17.3588 5.63599ZM4.63409 5.63647C4.63409 5.08419 5.0818 4.63647 5.63409 4.63647H5.64307C6.19535 4.63647 6.64307 5.08419 6.64307 5.63647C6.64307 6.18876 6.19535 6.63647 5.64307 6.63647H5.63409C5.0818 6.63647 4.63409 6.18876 4.63409 5.63647ZM2 12.0006C2 11.4483 2.44772 11.0006 3 11.0006H3.00898C3.56126 11.0006 4.00898 11.4483 4.00898 12.0006C4.00898 12.5529 3.56126 13.0006 3.00898 13.0006H3C2.44772 13.0006 2 12.5529 2 12.0006ZM19.991 12.0006C19.991 11.4483 20.4387 11.0006 20.991 11.0006H21C21.5523 11.0006 22 11.4483 22 12.0006C22 12.5529 21.5523 13.0006 21 13.0006H20.991C20.4387 13.0006 19.991 12.5529 19.991 12.0006ZM4.63409 18.364C4.63409 17.8117 5.0818 17.364 5.63409 17.364H5.64307C6.19535 17.364 6.64307 17.8117 6.64307 18.364C6.64307 18.9163 6.19535 19.364 5.64307 19.364H5.63409C5.0818 19.364 4.63409 18.9163 4.63409 18.364ZM17.3582 18.3645C17.3582 17.8122 17.8059 17.3645 18.3582 17.3645H18.3672C18.9195 17.3645 19.3672 17.8122 19.3672 18.3645C19.3672 18.9168 18.9195 19.3645 18.3672 19.3645H18.3582C17.8059 19.3645 17.3582 18.9168 17.3582 18.3645ZM10.9961 21C10.9961 20.4477 11.4438 20 11.9961 20H12.0051C12.5574 20 13.0051 20.4477 13.0051 21C13.0051 21.5523 12.5574 22 12.0051 22H11.9961C11.4438 22 10.9961 21.5523 10.9961 21Z"
+                    fill="var(--foreground)"
+                />
+            </svg>
+        </label>
+        <script src="https://cdn.jsdelivr.net/npm/motion@latest/dist/motion.js"></script>
+        <script src="../scripts/main.js"></script>
+    </body>
+</html>
